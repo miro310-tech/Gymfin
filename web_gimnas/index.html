@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<!-- Indica al navegador que aquest document utilitza HTML5. -->
+<html lang="ca">
+<head>
+  <!-- Permet mostrar correctament accents i caràcters propis del català. -->
+  <meta charset="UTF-8">
+  <!-- Fa que l'amplada s'adapti a mòbils, tauletes i ordinadors. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Descriu la pàgina als cercadors. -->
+  <meta name="description" content="Gymfin: gimnàs i centre d'entrenament amb zona de musculació, classes dirigides i entrenament personal.">
+  <!-- Paraules clau relacionades amb el contingut del gimnàs. -->
+  <meta name="keywords" content="Gymfin, gimnàs, fitness, musculació, classes dirigides, entrenament">
+  <!-- Autor de la pàgina; substitueix aquest nom si cal. -->
+  <meta name="author" content="Miha">
+  <!-- Títol que es mostra a la pestanya del navegador. -->
+  <title>Inici | Gymfin</title>
+  <!-- Carrega els estils compartits per totes les pàgines. -->
+  <link rel="stylesheet" href="css/estils.css">
+  <!-- Les dades estructurades ajuden els cercadors a identificar el gimnàs. -->
+  <link rel="shortcut icon" href="./img/Logo Gymfin.png" type="image/x-icon">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthClub",
+    "name": "Gymfin",
+    "description": "Gimnàs especialitzat en força, condicionament físic, classes dirigides i salut.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carrer de l'Esport, 24",
+      "addressLocality": "Reus",
+      "postalCode": "43201",
+      "addressCountry": "ES"
+    },
+    "telephone": "+34977000111"
+  }
+  </script>
+</head>
+<body>
+  <!-- Capçalera comuna amb el nom del gimnàs i la navegació principal. -->
+  <header id="capcalera">
+    <h1>Gymfin</h1>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inici</a></li>
+        <li><a href="serveis.html">Serveis</a></li>
+        <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Conté la informació principal d'aquesta pàgina. -->
+  <main>
+    <!-- Presenta el gimnàs i destaca la promoció. -->
+    <section>
+      <h2>Benvingut a Gymfin</h2>
+      <p>A <strong>Gymfin</strong> t'oferim un espai d'entrenament dissenyat per millorar la teva força, resistència i benestar diari amb equipament modern i atenció propera.</p>
+      <p class="destacat">Promoció especial: matrícula gratuïta aquest mes en triar qualsevol quota trimestral a Gymfin.</p>
+    </section>
+    <!-- Galeria amb fotografies de les instal·lacions i textos alternatius. -->
+    <section id="fotografies">
+      <h2>Instal·lacions de Gymfin</h2>
+      <figure>
+        <img src="img/sala de pesas gym.jpeg" alt="Sala de musculació i pes lliure del gimnàs Gymfin">
+        <figcaption>Zona de musculació i força lliure.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/sala de sppining.jpeg" alt="Classe dirigida i zona de cardio a Gymfin">
+        <figcaption>Classes dirigides i condicionament cardiovascular.</figcaption>
+      </figure>
+    </section>
+    <!-- Vídeo incrustat; el títol facilita identificar-lo amb lectors de pantalla. -->
+    <section id="video-gimnas">
+      <h2>Entrena amb nosaltres</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/ml6cT4AZdqI" title="Vídeo d'entrenament a Gymfin" loading="lazy" allowfullscreen></iframe>
+    </section>
+  </main>
+  <!-- Informació complementària sobre els horaris del centre. -->
+  <aside>
+    <h2>Horari de Gymfin</h2>
+    <p><strong>Dilluns a divendres:</strong> 06:30–22:30</p>
+    <p><strong>Dissabtes:</strong> 08:00–20:00</p>
+    <p><strong>Diumenges i festius:</strong> 09:00–14:00</p>
+  </aside>
+  <!-- Peu de pàgina amb l'avís de galetes tècniques i l'enllaç de privadesa. -->
+  <footer>
+    <p>&copy; 2026 Gymfin. Aquest lloc utilitza galetes tècniques necessàries. <a href="privacitat.html">Política de privadesa</a>.</p>
+  </footer>
+</body>
+</html>
+
